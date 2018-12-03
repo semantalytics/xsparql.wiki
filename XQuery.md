@@ -1,0 +1,16 @@
+- [XQJ](https://docs.oracle.com/database/121/ADXDK/adx_j_xqj.htm#ADXDK99930)
+- [Saxon](http://saxon.sourceforge.net/)
+- [Qexo](http://www.gnu.org/software/qexo/)
+- [BEA](https://docs.oracle.com/cd/E13167_01/aldsp/docs25/xquery/extensions.html)
+- [BaseX](http://www.basex.org/)
+- [exist-db](http://exist.sourceforge.net/)
+- VXQuery
+- Jsoniq
+- [MXQuery](http://mxquery.org/)
+- [NUX](http://dst.lbl.gov/ACSSoftware/nux/)
+- [OrientX](http://idke.ruc.edu.cn/orientx/)
+- [Rainbow](http://davis.wpi.edu/dsrg/PROJECTS/rainbow/)
+- [XBird](http://code.google.com/p/xbird/)
+- [XQEngine](http://xqengine.sourceforge.net/)
+- [XQP](http://lambda.uta.edu/xqp/)
+- [XQuare](http://xquare.ow2.org/)
