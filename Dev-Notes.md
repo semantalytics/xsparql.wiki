@@ -1,0 +1,4 @@
+- Packaging with http://expath.org/ ? 
+- Update to Antlr4
+- Update to XQuery 3.1
+- Update to SPARQL 1.1
