@@ -4,8 +4,8 @@
 - [BEA](https://docs.oracle.com/cd/E13167_01/aldsp/docs25/xquery/extensions.html)
 - [BaseX](http://www.basex.org/)
 - [exist-db](http://exist.sourceforge.net/)
-- VXQuery
-- Jsoniq
+- [VXQuery](https://vxquery.apache.org/)
+- [Jsoniq](http://www.jsoniq.org/)
 - [MXQuery](http://mxquery.org/)
 - [NUX](http://dst.lbl.gov/ACSSoftware/nux/)
 - [OrientX](http://idke.ruc.edu.cn/orientx/)
