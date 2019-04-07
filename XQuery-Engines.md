@@ -15,3 +15,4 @@
 - [XQP](http://lambda.uta.edu/xqp/)
 - [XQuare](http://xquare.ow2.org/)
 - [Zorba](http://www.zorba.io/home)
+- [brackit](https://github.com/sebbae/brackit)
